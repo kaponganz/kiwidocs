@@ -114,6 +114,8 @@ _No previous versions archived yet._
 | Board size | 39 x 39 mm |
 | Mounting holes | 30.5 x 30.5 mm |
 
+**3D models (STEP):** [Flight controller](download/KiwiH743-wing-fc-step.zip) · [PDB](download/KiwiH743-wing-pdb-step.zip)
+
 ---
 
 ## Serial Ports
@@ -732,6 +734,49 @@ Built around the STM32H743, the flight controller provides dual IMUs with hardwa
 - 0.1 mOhm current sensor
 - 36 x 39 mm mounting holes
 - 42 x 75 mm board dimensions
+
+### PDB isolator (3D-printed)
+
+<img src="h743-wing-pdb-isolator-stack.png" width="700">
+
+A PETG part that goes between the PDB and the flight controller. It has two jobs:
+
+- **Isolation.** A flat 0.8 mm sheet covers the PDB. Parts and pads on the FC bottom cannot touch the PDB inductors and pads, also when the FC moves on its bushings.
+- **PDB fixing.** Four printed columns replace the bottom silicone bushings. Under each column, a key goes into the edge notch of the PDB mounting hole and holds the PDB in X and Y.
+
+Stack at each corner, bottom up, one M3x25 bolt:
+
+| Layer | Height |
+|---|---|
+| Bolt head | |
+| PDB | 2.0 mm |
+| Printed column (isolator) | 8 mm |
+| Silicone bushing, 6 mm OD | 8 mm |
+| Flight controller | |
+| M3 nut | |
+
+<img src="h743-wing-pdb-isolator.png" width="500">
+
+| Parameter | Value |
+|---|---|
+| Size | 42 x 55.8 x 9.6 mm |
+| Sheet | 0.8 mm thick, top face level with the column tops |
+| Columns | 6 mm OD (= bushing OD), 8 mm tall, 3.4 mm bore |
+| PDB top to FC bottom | 16 mm |
+| Clearance | 2.4 mm above the PDB inductors, 4.65 mm below the lowest FC part |
+
+The keys are 1.6 mm long, shorter than the PDB is thick, so the bolt head seats on the PDB bottom. Each key tapers 0.4 mm per side from the column to its tip. When you tighten the bolt, the key wedges into its notch and removes the play.
+
+**Print:** PETG, sheet top face down on the bed, columns up, no supports. The 3.4 mm bore gives an M3 free fit, because vertical holes print about 0.2 mm small.
+
+**Assembly:**
+
+1. Put the four M3x25 bolts through the PDB from the bottom.
+2. Put the isolator on the PDB, keys into the four hole notches.
+3. Put a silicone bushing on each column.
+4. Put the FC on the bushings and install the nuts.
+
+**Download:** [STEP](download/KiwiH743-wing-pdb-isolator.step) · [STL](download/KiwiH743-wing-pdb-isolator.stl)
 
 ---
 

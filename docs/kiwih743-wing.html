@@ -44,10 +44,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-c4ea4c0a.js";
+            window.path_to_searchindex_js = "searchindex-ae7316fd.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-eb5214c2.js"></script>
+        <script src="toc-3c26ad55.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -311,6 +311,7 @@
 </tbody>
 </table>
 </div>
+<p><strong>3D models (STEP):</strong> <a href="download/KiwiH743-wing-fc-step.zip">Flight controller</a> · <a href="download/KiwiH743-wing-pdb-step.zip">PDB</a></p>
 <hr>
 <h2 id="serial-ports"><a class="header" href="#serial-ports">Serial Ports</a></h2>
 <p>Ports without DMA fall back to interrupt + FIFO and are not deterministic at high baud.</p>
@@ -996,6 +997,54 @@ osd_layout 0 30 1 12 V     # messages
 <li>36 x 39 mm mounting holes</li>
 <li>42 x 75 mm board dimensions</li>
 </ul>
+<h3 id="pdb-isolator-3d-printed"><a class="header" href="#pdb-isolator-3d-printed">PDB isolator (3D-printed)</a></h3>
+<img src="h743-wing-pdb-isolator-stack.png" width="700">
+<p>A PETG part that goes between the PDB and the flight controller. It has two jobs:</p>
+<ul>
+<li><strong>Isolation.</strong> A flat 0.8 mm sheet covers the PDB. Parts and pads on the FC bottom cannot touch the PDB inductors and pads, also when the FC moves on its bushings.</li>
+<li><strong>PDB fixing.</strong> Four printed columns replace the bottom silicone bushings. Under each column, a key goes into the edge notch of the PDB mounting hole and holds the PDB in X and Y.</li>
+</ul>
+<p>Stack at each corner, bottom up, one M3x25 bolt:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Layer</th><th>Height</th></tr>
+</thead>
+<tbody>
+<tr><td>Bolt head</td><td></td></tr>
+<tr><td>PDB</td><td>2.0 mm</td></tr>
+<tr><td>Printed column (isolator)</td><td>8 mm</td></tr>
+<tr><td>Silicone bushing, 6 mm OD</td><td>8 mm</td></tr>
+<tr><td>Flight controller</td><td></td></tr>
+<tr><td>M3 nut</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<img src="h743-wing-pdb-isolator.png" width="500">
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Parameter</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Size</td><td>42 x 55.8 x 9.6 mm</td></tr>
+<tr><td>Sheet</td><td>0.8 mm thick, top face level with the column tops</td></tr>
+<tr><td>Columns</td><td>6 mm OD (= bushing OD), 8 mm tall, 3.4 mm bore</td></tr>
+<tr><td>PDB top to FC bottom</td><td>16 mm</td></tr>
+<tr><td>Clearance</td><td>2.4 mm above the PDB inductors, 4.65 mm below the lowest FC part</td></tr>
+</tbody>
+</table>
+</div>
+<p>The keys are 1.6 mm long, shorter than the PDB is thick, so the bolt head seats on the PDB bottom. Each key tapers 0.4 mm per side from the column to its tip. When you tighten the bolt, the key wedges into its notch and removes the play.</p>
+<p><strong>Print:</strong> PETG, sheet top face down on the bed, columns up, no supports. The 3.4 mm bore gives an M3 free fit, because vertical holes print about 0.2 mm small.</p>
+<p><strong>Assembly:</strong></p>
+<ol>
+<li>Put the four M3x25 bolts through the PDB from the bottom.</li>
+<li>Put the isolator on the PDB, keys into the four hole notches.</li>
+<li>Put a silicone bushing on each column.</li>
+<li>Put the FC on the bushings and install the nuts.</li>
+</ol>
+<p><strong>Download:</strong> <a href="download/KiwiH743-wing-pdb-isolator.step">STEP</a> · <a href="download/KiwiH743-wing-pdb-isolator.stl">STL</a></p>
 <hr>
 <h2 id="other"><a class="header" href="#other">Other</a></h2>
 <div class="table-wrapper">
@@ -1190,7 +1239,7 @@ osd_layout 0 30 1 12 V     # messages
 
         <script src="elasticlunr-ef4e11c1.min.js"></script>
         <script src="mark-09e88c2c.min.js"></script>
-        <script src="searcher-09f2665d.js"></script>
+        <script src="searcher-c2a407aa.js"></script>
 
         <script src="clipboard-1626706a.min.js"></script>
         <script src="highlight-abc7f01d.js"></script>

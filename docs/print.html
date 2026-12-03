@@ -45,10 +45,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-c4ea4c0a.js";
+            window.path_to_searchindex_js = "searchindex-ae7316fd.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-eb5214c2.js"></script>
+        <script src="toc-3c26ad55.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -238,7 +238,7 @@ is designed to support your development process from start to finish.</p>
 </ul>
 <hr><div style="break-before: page; page-break-before: always;"></div>
 <h1 id="kiwi-ground-station-kit"><a class="header" href="#kiwi-ground-station-kit">Kiwi Ground Station Kit</a></h1>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="kiwi-GS.png" alt="kiwi-GS.png"><span class="img-wrapper"><img src="kiwi-GS.png" alt="kiwi-GS.png"></span></label></p>
+<p><img src="kiwi-GS.png" alt="kiwi-GS.png"></p>
 <h2 id="firmware"><a class="header" href="#firmware">Firmware</a></h2>
 <div class="table-wrapper">
 <table>
@@ -516,7 +516,7 @@ is designed to support your development process from start to finish.</p>
 <p>ArduPilot AntennaTracker firmware for KiwiF405-12S-Tracker. Flash via Mission Planner or <code>apj</code> upload over USB.</p>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="drobodrone-плата-для-керування-піротехнічними-системами"><a class="header" href="#drobodrone-плата-для-керування-піротехнічними-системами">Drobodrone: Плата для керування піротехнічними системами</a></h1>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="drobodrone.png" alt="image"><span class="img-wrapper"><img src="drobodrone.png" alt="image"></span></label></p>
+<p><img src="drobodrone.png" alt="image"></p>
 <p><a href="https://kiwidrone.com.ua/drobodrone/" target="_blank" class="buy-online">Buy Online</a>
 <a href="https://kiwidrone.com.ua/drobodrone/" target="_blank" class="buy-online-sticky">Buy Online</a></p>
 <h2 id="опис"><a class="header" href="#опис">Опис</a></h2>
@@ -2495,7 +2495,7 @@ CAN_D1_PROTOCOL = 1   (DroneCAN)
 </ul>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="flight-controller-board-kiwi-f405-12s-configuration"><a class="header" href="#flight-controller-board-kiwi-f405-12s-configuration">Flight Controller Board: KIWI F405 12S Configuration</a></h1>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="kiwif405-12s.jpeg" alt="kiwif405-12s.jpeg"><span class="img-wrapper"><img src="kiwif405-12s.jpeg" alt="kiwif405-12s.jpeg"></span></label></p>
+<p><img src="kiwif405-12s.jpeg" alt="kiwif405-12s.jpeg"></p>
 <p><a href="https://kiwidrone.com.ua/kiwi-f405-flight-controller/" target="_blank" class="buy-online">Buy Online</a>
 <a href="https://kiwidrone.com.ua/kiwi-f405-flight-controller/" target="_blank" class="buy-online-sticky">Buy Online</a></p>
 <nav class="quick-nav">
@@ -2838,7 +2838,7 @@ save
 </ul>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="kiwih743-12s-flight-controller"><a class="header" href="#kiwih743-12s-flight-controller">KiwiH743 12S Flight Controller</a></h1>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="KiwiH743.jpg" alt="KiwiH743.jpg"><span class="img-wrapper"><img src="KiwiH743.jpg" alt="KiwiH743.jpg"></span></label></p>
+<p><img src="KiwiH743.jpg" alt="KiwiH743.jpg"></p>
 <p><a href="https://kiwidrone.com.ua/kiwi-h743-fpv/" target="_blank" class="buy-online">Buy Online</a>
 <a href="https://kiwidrone.com.ua/kiwi-h743-fpv/" target="_blank" class="buy-online-sticky">Buy Online</a></p>
 <nav class="quick-nav">
@@ -2949,6 +2949,7 @@ and support for dual IMUs, barometer, and OSD integration.</p>
 <li>LED: PE4 (active low)</li>
 <li>Dimensions: 36×36 mm, mounting 30.5×30.5 mm</li>
 </ul>
+<p><strong>3D model (STEP):</strong> <a href="download/KiwiH743-step.zip">KiwiH743</a></p>
 <hr>
 <h2 id="serial-ports-2"><a class="header" href="#serial-ports-2">Serial Ports</a></h2>
 <p>Pin column is in <strong>TX, RX</strong> order. Ports without DMA fall back to interrupt + FIFO and are not deterministic at high baud.</p>
@@ -3336,6 +3337,7 @@ relay:off(1)     -- RELAY2 OFF
 </tbody>
 </table>
 </div>
+<p><strong>3D models (STEP):</strong> <a href="download/KiwiH743-wing-fc-step.zip">Flight controller</a> · <a href="download/KiwiH743-wing-pdb-step.zip">PDB</a></p>
 <hr>
 <h2 id="serial-ports-3"><a class="header" href="#serial-ports-3">Serial Ports</a></h2>
 <p>Ports without DMA fall back to interrupt + FIFO and are not deterministic at high baud.</p>
@@ -4021,6 +4023,54 @@ osd_layout 0 30 1 12 V     # messages
 <li>36 x 39 mm mounting holes</li>
 <li>42 x 75 mm board dimensions</li>
 </ul>
+<h3 id="pdb-isolator-3d-printed"><a class="header" href="#pdb-isolator-3d-printed">PDB isolator (3D-printed)</a></h3>
+<img src="h743-wing-pdb-isolator-stack.png" width="700">
+<p>A PETG part that goes between the PDB and the flight controller. It has two jobs:</p>
+<ul>
+<li><strong>Isolation.</strong> A flat 0.8 mm sheet covers the PDB. Parts and pads on the FC bottom cannot touch the PDB inductors and pads, also when the FC moves on its bushings.</li>
+<li><strong>PDB fixing.</strong> Four printed columns replace the bottom silicone bushings. Under each column, a key goes into the edge notch of the PDB mounting hole and holds the PDB in X and Y.</li>
+</ul>
+<p>Stack at each corner, bottom up, one M3x25 bolt:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Layer</th><th>Height</th></tr>
+</thead>
+<tbody>
+<tr><td>Bolt head</td><td></td></tr>
+<tr><td>PDB</td><td>2.0 mm</td></tr>
+<tr><td>Printed column (isolator)</td><td>8 mm</td></tr>
+<tr><td>Silicone bushing, 6 mm OD</td><td>8 mm</td></tr>
+<tr><td>Flight controller</td><td></td></tr>
+<tr><td>M3 nut</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<img src="h743-wing-pdb-isolator.png" width="500">
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Parameter</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>Size</td><td>42 x 55.8 x 9.6 mm</td></tr>
+<tr><td>Sheet</td><td>0.8 mm thick, top face level with the column tops</td></tr>
+<tr><td>Columns</td><td>6 mm OD (= bushing OD), 8 mm tall, 3.4 mm bore</td></tr>
+<tr><td>PDB top to FC bottom</td><td>16 mm</td></tr>
+<tr><td>Clearance</td><td>2.4 mm above the PDB inductors, 4.65 mm below the lowest FC part</td></tr>
+</tbody>
+</table>
+</div>
+<p>The keys are 1.6 mm long, shorter than the PDB is thick, so the bolt head seats on the PDB bottom. Each key tapers 0.4 mm per side from the column to its tip. When you tighten the bolt, the key wedges into its notch and removes the play.</p>
+<p><strong>Print:</strong> PETG, sheet top face down on the bed, columns up, no supports. The 3.4 mm bore gives an M3 free fit, because vertical holes print about 0.2 mm small.</p>
+<p><strong>Assembly:</strong></p>
+<ol>
+<li>Put the four M3x25 bolts through the PDB from the bottom.</li>
+<li>Put the isolator on the PDB, keys into the four hole notches.</li>
+<li>Put a silicone bushing on each column.</li>
+<li>Put the FC on the bushings and install the nuts.</li>
+</ol>
+<p><strong>Download:</strong> <a href="download/KiwiH743-wing-pdb-isolator.step">STEP</a> · <a href="download/KiwiH743-wing-pdb-isolator.stl">STL</a></p>
 <hr>
 <h2 id="other"><a class="header" href="#other">Other</a></h2>
 <div class="table-wrapper">
@@ -4492,10 +4542,10 @@ support for relays, sensors, and telemetry makes it ready for real-world mission
 </tbody>
 </table>
 </div>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/package-3d.jpg" alt="Package"><span class="img-wrapper"><img src="icm-42688p-hxy/package-3d.jpg" alt="Package"></span></label></p>
+<p><img src="icm-42688p-hxy/package-3d.jpg" alt="Package"></p>
 <hr>
 <h2 id="internal-block-diagram"><a class="header" href="#internal-block-diagram">Internal Block Diagram</a></h2>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/block-diagram.png" alt="Block Diagram"><span class="img-wrapper"><img src="icm-42688p-hxy/block-diagram.png" alt="Block Diagram"></span></label></p>
+<p><img src="icm-42688p-hxy/block-diagram.png" alt="Block Diagram"></p>
 <p>The internal architecture includes:</p>
 <ul>
 <li>MEMS gyroscope drive (CV, Demod, LPF, VCO, MUX/VGA) with quadrature compensation</li>
@@ -4529,7 +4579,7 @@ support for relays, sensors, and telemetry makes it ready for real-world mission
 <hr>
 <h2 id="pin-description"><a class="header" href="#pin-description">Pin Description</a></h2>
 <p>Package: LGA14-2.5x3x1.00mm3</p>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/package-dimensions.jpg" alt="Package Dimensions"><span class="img-wrapper"><img src="icm-42688p-hxy/package-dimensions.jpg" alt="Package Dimensions"></span></label></p>
+<p><img src="icm-42688p-hxy/package-dimensions.jpg" alt="Package Dimensions"></p>
 <h3 id="acceleration-direction"><a class="header" href="#acceleration-direction">Acceleration Direction</a></h3>
 <p>X, Y, Z axes as marked on package (pin 1 indicator dot at corner).</p>
 <h3 id="gyroscope-direction-top-view"><a class="header" href="#gyroscope-direction-top-view">Gyroscope Direction (top view)</a></h3>
@@ -4695,7 +4745,7 @@ support for relays, sensors, and telemetry makes it ready for real-world mission
 </table>
 </div>
 <p><strong>Note:</strong> 10 MHz clock rate.</p>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-timing-params.jpg" alt="SPI Timing Parameters"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-timing-params.jpg" alt="SPI Timing Parameters"></span></label></p>
+<p><img src="icm-42688p-hxy/spi-timing-params.jpg" alt="SPI Timing Parameters"></p>
 <hr>
 <h2 id="functional-description"><a class="header" href="#functional-description">Functional Description</a></h2>
 <h3 id="1-terminology"><a class="header" href="#1-terminology">1. Terminology</a></h3>
@@ -4834,9 +4884,9 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 </table>
 </div>
 <h4 id="321-spi-read"><a class="header" href="#321-spi-read">3.2.1 SPI Read</a></h4>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-read-timing.png" alt="SPI Read Timing"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-read-timing.png" alt="SPI Read Timing"></span></label></p>
+<p><img src="icm-42688p-hxy/spi-read-timing.png" alt="SPI Read Timing"></p>
 <p>SPI read command completes in 16 clocks. Multi-byte reads add 8 more clock cycles per byte.</p>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-multi-read.png" alt="SPI Multi-Byte Read"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-multi-read.png" alt="SPI Multi-Byte Read"></span></label></p>
+<p><img src="icm-42688p-hxy/spi-multi-read.png" alt="SPI Multi-Byte Read"></p>
 <ul>
 <li>Bit0: R/W control bit, set to 1</li>
 <li>Bit1-7: Address AD(6:0) is the register address</li>
@@ -4844,9 +4894,9 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 <li>Bit16-…: Data DO(…:8) (read mode), additional data (MSB first)</li>
 </ul>
 <h4 id="322-spi-write"><a class="header" href="#322-spi-write">3.2.2 SPI Write</a></h4>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-write.png" alt="SPI Write Timing"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-write.png" alt="SPI Write Timing"></span></label></p>
+<p><img src="icm-42688p-hxy/spi-write.png" alt="SPI Write Timing"></p>
 <p>SPI single-byte write command completes in 16 clocks. Multi-byte writes add 8 more clock cycles per byte.</p>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-multi-write.png" alt="SPI Multi-Byte Write"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-multi-write.png" alt="SPI Multi-Byte Write"></span></label></p>
+<p><img src="icm-42688p-hxy/spi-multi-write.png" alt="SPI Multi-Byte Write"></p>
 <ul>
 <li>Bit0: R/W control bit, set to 0</li>
 <li>Bit1-7: Address AD(6:0) is the register address</li>
@@ -4854,7 +4904,7 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 <li>Bit16-…: Data DI(…:8) (write mode), additional data written (MSB first)</li>
 </ul>
 <h4 id="323-spi-3-wire-mode-read"><a class="header" href="#323-spi-3-wire-mode-read">3.2.3 SPI 3-Wire Mode Read</a></h4>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-3wire-read.png" alt="SPI 3-Wire Read"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-3wire-read.png" alt="SPI 3-Wire Read"></span></label></p>
+<p><img src="icm-42688p-hxy/spi-3wire-read.png" alt="SPI 3-Wire Read"></p>
 <p>3-wire mode is configured by writing 1 to the SIM bit. 4-wire write and 3-wire write use only 3 signal lines with identical logic and timing, so 4-wire write configures the slave device to 3-wire mode first, then 3-wire mode access is used.</p>
 <p>SPI read command completes in 16 clocks.</p>
 <ul>
@@ -5121,9 +5171,9 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 <hr>
 <hr>
 <h2 id="6d-orientation-detection"><a class="header" href="#6d-orientation-detection">6D Orientation Detection</a></h2>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/orientation-6d.jpg" alt="6D Orientation Detection"><span class="img-wrapper"><img src="icm-42688p-hxy/orientation-6d.jpg" alt="6D Orientation Detection"></span></label></p>
+<p><img src="icm-42688p-hxy/orientation-6d.jpg" alt="6D Orientation Detection"></p>
 <h2 id="gyroscope-mounting-orientations"><a class="header" href="#gyroscope-mounting-orientations">Gyroscope Mounting Orientations</a></h2>
-<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/gyro-mounting-orientations.png" alt="Gyroscope Mounting Orientations"><span class="img-wrapper"><img src="icm-42688p-hxy/gyro-mounting-orientations.png" alt="Gyroscope Mounting Orientations"></span></label></p>
+<p><img src="icm-42688p-hxy/gyro-mounting-orientations.png" alt="Gyroscope Mounting Orientations"></p>
 <hr>
 <p><em>Translated from Chinese datasheet by HuaXuanYang (HXY) Electronics. This is NOT the original InvenSense/TDK ICM-42688-P datasheet — it is a compatible/clone part from HXY with similar register interface. Original document: ICM-42688P-HXY.pdf</em></p>
 <div style="break-before: page; page-break-before: always;"></div>
@@ -5912,7 +5962,7 @@ regulations, spectrum use requirements, and program-specific safety guidelines.<
 
         <script src="elasticlunr-ef4e11c1.min.js"></script>
         <script src="mark-09e88c2c.min.js"></script>
-        <script src="searcher-09f2665d.js"></script>
+        <script src="searcher-c2a407aa.js"></script>
 
         <script src="clipboard-1626706a.min.js"></script>
         <script src="highlight-abc7f01d.js"></script>
