@@ -29,7 +29,7 @@
 
 The **KiwiH743-Wing** is a Pixhawk-format flight controller system consisting of two boards: a Flight Controller and a Power Distribution Board (PDB). Designed for expendable quadcopters and long-range fixed-wing drones. Ready to use with Rover, Wing, Quadcopter, and Hexacopter configurations.
 
-**Premium features:** GPS-less takeoff, FBWB heading hold, RTL heading mode, IRC Tramp VTX control, VRX integration (TBS Fusion, Skyzone Steadyview), wind override from GCS.
+**Premium features:** GPS-less takeoff, FBWB heading hold, RTL heading mode, IRC Tramp VTX control, SmartAudio 10 W VTX control, VRX integration (TBS Fusion, Skyzone Steadyview), wind override from GCS.
 
 ---
 
@@ -542,6 +542,72 @@ RTL does not fly to home. The autopilot flies a fixed heading at RTL altitude. G
 Full IRC Tramp protocol support under ArduPilot. Change VTX power, band, channel, and pit mode directly from your GCS or OSD — no need for SmartAudio.
 
 Works with TBS Unify, Rush Tank, and other Tramp-compatible VTXs.
+
+### SmartAudio 10 W VTX (AKK Alpha 10)
+
+ArduPilot 4.6 and 4.7 control the AKK Alpha 10 (5.8 GHz, 1/3/5/7/10 W) with SmartAudio 2.0. All five power levels are available, including 10 W. The OSD and the GCS messages show the real power (`1W` to `10W`).
+
+Requires an ArduPilot 4.6 or 4.7 build later than 2026-12-08. ArduPilot 4.5 does not have this feature. Older builds do not have the parameters `VTX_CUST_LVL` and `VTX_CUST_TXT0`..`VTX_CUST_TXT4`.
+
+**Wiring:** VTX connector. Connect the VTX SmartAudio wire to `R2` (white) and set `SERIAL2_OPTIONS 8` (swap TX/RX). If you connect it to `T2` (green), set `SERIAL2_OPTIONS 0`.
+
+**Parameters** (Mission Planner `.param` format). Load the file, then reboot the flight controller:
+
+```
+SERIAL2_PROTOCOL,37
+SERIAL2_OPTIONS,8
+VTX_ENABLE,1
+VTX_POWER,25
+VTX_OPTIONS,104
+VTX_BAND,3
+VTX_CHANNEL,3
+VTX_FREQ,5800
+VTX_MAX_POWER,10000
+VTX_CUST_PWR,10000
+VTX_CUST_DBM,0
+VTX_CUST_LVL,4
+VTX_CUST_TXT0,1000
+VTX_CUST_TXT1,3000
+VTX_CUST_TXT2,5000
+VTX_CUST_TXT3,7000
+VTX_CUST_TXT4,10000
+RC10_OPTION,94
+OSD1_VTX_PWR_EN,1
+```
+
+| Parameter | Value | Function |
+|---|---|---|
+| `SERIAL2_PROTOCOL` | 37 | SmartAudio on Serial 2 (VTX connector) |
+| `VTX_POWER` | 25 | Start power. 25 is level 0 (1 W) |
+| `VTX_OPTIONS` | 104 | Unlocked (8), 1 stop bit (32), ignore CRC (64). Do not set the pit mode bits 0, 1 and 2 |
+| `VTX_BAND`, `VTX_CHANNEL`, `VTX_FREQ` | 3, 3, 5800 | Example: band F, channel 4, 5800 MHz. Change all three, or set only `VTX_FREQ` |
+| `VTX_MAX_POWER` | 10000 | Lets the power switch select the 10 W level |
+| `VTX_CUST_PWR`, `VTX_CUST_LVL` | 10000, 4 | Adds 10 W as SmartAudio level 4 |
+| `VTX_CUST_TXT0`..`4` | 1000..10000 | Real power of levels 0 to 4 in mW. Used only for the OSD and GCS text |
+| `RC10_OPTION` | 94 | VTX power switch on RC channel 10. Use the channel of your switch |
+
+SmartAudio 2.0 sends a power level number, not a power in mW. The `VTX_POWER` values are labels for the levels:
+
+| `VTX_POWER` | SmartAudio level | Output | OSD |
+|---|---|---|---|
+| 25 | 0 | 1 W | `1W` |
+| 200 | 1 | 3 W | `3W` |
+| 500 | 2 | 5 W | `5W` |
+| 800 | 3 | 7 W | `7W` |
+| 10000 | 4 | 10 W | `10W` |
+
+**Power switch:**
+
+| Switch | Positions |
+|---|---|
+| 3-position | 1 W, 5 W, 10 W |
+| 6-position | 1 W, 3 W, 5 W, 5 W, 7 W, 10 W |
+
+Each power change that the VTX accepts gives a GCS message, for example `VTX: SA2.0 F4 5800MHz, 5W`.
+
+**Pit mode:** SmartAudio 2.0 cannot turn pit mode on (Betaflight has the same limit). The Alpha 10 stops answering SmartAudio after a pit-on command, until a VTX power cycle. For this reason the firmware never sends pit-on to a SmartAudio 2.0 VTX, and the lowest switch position is 1 W. If the VTX starts in pit mode (OSD `PIT`), clear bit 0 of `VTX_OPTIONS`: the firmware then takes the VTX out of pit mode.
+
+> **Warning:** At 7 W and 10 W the VTX gets hot in seconds without airflow. Connect the antenna before you apply power, and give the VTX airflow on the bench.
 
 ### VRX Integration (TBS Fusion / Skyzone)
 

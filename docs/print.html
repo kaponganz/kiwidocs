@@ -45,10 +45,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-ae7316fd.js";
+            window.path_to_searchindex_js = "searchindex-06df2318.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-3c26ad55.js"></script>
+        <script src="toc-eb5214c2.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -238,7 +238,7 @@ is designed to support your development process from start to finish.</p>
 </ul>
 <hr><div style="break-before: page; page-break-before: always;"></div>
 <h1 id="kiwi-ground-station-kit"><a class="header" href="#kiwi-ground-station-kit">Kiwi Ground Station Kit</a></h1>
-<p><img src="kiwi-GS.png" alt="kiwi-GS.png"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="kiwi-GS.png" alt="kiwi-GS.png"><span class="img-wrapper"><img src="kiwi-GS.png" alt="kiwi-GS.png"></span></label></p>
 <h2 id="firmware"><a class="header" href="#firmware">Firmware</a></h2>
 <div class="table-wrapper">
 <table>
@@ -516,7 +516,7 @@ is designed to support your development process from start to finish.</p>
 <p>ArduPilot AntennaTracker firmware for KiwiF405-12S-Tracker. Flash via Mission Planner or <code>apj</code> upload over USB.</p>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="drobodrone-плата-для-керування-піротехнічними-системами"><a class="header" href="#drobodrone-плата-для-керування-піротехнічними-системами">Drobodrone: Плата для керування піротехнічними системами</a></h1>
-<p><img src="drobodrone.png" alt="image"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="drobodrone.png" alt="image"><span class="img-wrapper"><img src="drobodrone.png" alt="image"></span></label></p>
 <p><a href="https://kiwidrone.com.ua/drobodrone/" target="_blank" class="buy-online">Buy Online</a>
 <a href="https://kiwidrone.com.ua/drobodrone/" target="_blank" class="buy-online-sticky">Buy Online</a></p>
 <h2 id="опис"><a class="header" href="#опис">Опис</a></h2>
@@ -2495,7 +2495,7 @@ CAN_D1_PROTOCOL = 1   (DroneCAN)
 </ul>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="flight-controller-board-kiwi-f405-12s-configuration"><a class="header" href="#flight-controller-board-kiwi-f405-12s-configuration">Flight Controller Board: KIWI F405 12S Configuration</a></h1>
-<p><img src="kiwif405-12s.jpeg" alt="kiwif405-12s.jpeg"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="kiwif405-12s.jpeg" alt="kiwif405-12s.jpeg"><span class="img-wrapper"><img src="kiwif405-12s.jpeg" alt="kiwif405-12s.jpeg"></span></label></p>
 <p><a href="https://kiwidrone.com.ua/kiwi-f405-flight-controller/" target="_blank" class="buy-online">Buy Online</a>
 <a href="https://kiwidrone.com.ua/kiwi-f405-flight-controller/" target="_blank" class="buy-online-sticky">Buy Online</a></p>
 <nav class="quick-nav">
@@ -2838,7 +2838,7 @@ save
 </ul>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="kiwih743-12s-flight-controller"><a class="header" href="#kiwih743-12s-flight-controller">KiwiH743 12S Flight Controller</a></h1>
-<p><img src="KiwiH743.jpg" alt="KiwiH743.jpg"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="KiwiH743.jpg" alt="KiwiH743.jpg"><span class="img-wrapper"><img src="KiwiH743.jpg" alt="KiwiH743.jpg"></span></label></p>
 <p><a href="https://kiwidrone.com.ua/kiwi-h743-fpv/" target="_blank" class="buy-online">Buy Online</a>
 <a href="https://kiwidrone.com.ua/kiwi-h743-fpv/" target="_blank" class="buy-online-sticky">Buy Online</a></p>
 <nav class="quick-nav">
@@ -3235,7 +3235,7 @@ relay:off(1)     -- RELAY2 OFF
 </nav>
 <h2 id="overview-4"><a class="header" href="#overview-4">Overview</a></h2>
 <p>The <strong>KiwiH743-Wing</strong> is a Pixhawk-format flight controller system consisting of two boards: a Flight Controller and a Power Distribution Board (PDB). Designed for expendable quadcopters and long-range fixed-wing drones. Ready to use with Rover, Wing, Quadcopter, and Hexacopter configurations.</p>
-<p><strong>Premium features:</strong> GPS-less takeoff, FBWB heading hold, RTL heading mode, IRC Tramp VTX control, VRX integration (TBS Fusion, Skyzone Steadyview), wind override from GCS.</p>
+<p><strong>Premium features:</strong> GPS-less takeoff, FBWB heading hold, RTL heading mode, IRC Tramp VTX control, SmartAudio 10 W VTX control, VRX integration (TBS Fusion, Skyzone Steadyview), wind override from GCS.</p>
 <hr>
 <h2 id="firmware-5"><a class="header" href="#firmware-5">Firmware</a></h2>
 <div class="table-wrapper">
@@ -3834,6 +3834,80 @@ relay set 5 0   # release reset
 <h3 id="irc-tramp-vtx-control"><a class="header" href="#irc-tramp-vtx-control">IRC Tramp VTX Control</a></h3>
 <p>Full IRC Tramp protocol support under ArduPilot. Change VTX power, band, channel, and pit mode directly from your GCS or OSD — no need for SmartAudio.</p>
 <p>Works with TBS Unify, Rush Tank, and other Tramp-compatible VTXs.</p>
+<h3 id="smartaudio-10-w-vtx-akk-alpha-10"><a class="header" href="#smartaudio-10-w-vtx-akk-alpha-10">SmartAudio 10 W VTX (AKK Alpha 10)</a></h3>
+<p>ArduPilot 4.6 and 4.7 control the AKK Alpha 10 (5.8 GHz, 1/3/5/7/10 W) with SmartAudio 2.0. All five power levels are available, including 10 W. The OSD and the GCS messages show the real power (<code>1W</code> to <code>10W</code>).</p>
+<p>Requires an ArduPilot 4.6 or 4.7 build later than 2026-12-08. ArduPilot 4.5 does not have this feature. Older builds do not have the parameters <code>VTX_CUST_LVL</code> and <code>VTX_CUST_TXT0</code>..<code>VTX_CUST_TXT4</code>.</p>
+<p><strong>Wiring:</strong> VTX connector. Connect the VTX SmartAudio wire to <code>R2</code> (white) and set <code>SERIAL2_OPTIONS 8</code> (swap TX/RX). If you connect it to <code>T2</code> (green), set <code>SERIAL2_OPTIONS 0</code>.</p>
+<p><strong>Parameters</strong> (Mission Planner <code>.param</code> format). Load the file, then reboot the flight controller:</p>
+<pre><code>SERIAL2_PROTOCOL,37
+SERIAL2_OPTIONS,8
+VTX_ENABLE,1
+VTX_POWER,25
+VTX_OPTIONS,104
+VTX_BAND,3
+VTX_CHANNEL,3
+VTX_FREQ,5800
+VTX_MAX_POWER,10000
+VTX_CUST_PWR,10000
+VTX_CUST_DBM,0
+VTX_CUST_LVL,4
+VTX_CUST_TXT0,1000
+VTX_CUST_TXT1,3000
+VTX_CUST_TXT2,5000
+VTX_CUST_TXT3,7000
+VTX_CUST_TXT4,10000
+RC10_OPTION,94
+OSD1_VTX_PWR_EN,1
+</code></pre>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Parameter</th><th>Value</th><th>Function</th></tr>
+</thead>
+<tbody>
+<tr><td><code>SERIAL2_PROTOCOL</code></td><td>37</td><td>SmartAudio on Serial 2 (VTX connector)</td></tr>
+<tr><td><code>VTX_POWER</code></td><td>25</td><td>Start power. 25 is level 0 (1 W)</td></tr>
+<tr><td><code>VTX_OPTIONS</code></td><td>104</td><td>Unlocked (8), 1 stop bit (32), ignore CRC (64). Do not set the pit mode bits 0, 1 and 2</td></tr>
+<tr><td><code>VTX_BAND</code>, <code>VTX_CHANNEL</code>, <code>VTX_FREQ</code></td><td>3, 3, 5800</td><td>Example: band F, channel 4, 5800 MHz. Change all three, or set only <code>VTX_FREQ</code></td></tr>
+<tr><td><code>VTX_MAX_POWER</code></td><td>10000</td><td>Lets the power switch select the 10 W level</td></tr>
+<tr><td><code>VTX_CUST_PWR</code>, <code>VTX_CUST_LVL</code></td><td>10000, 4</td><td>Adds 10 W as SmartAudio level 4</td></tr>
+<tr><td><code>VTX_CUST_TXT0</code>..<code>4</code></td><td>1000..10000</td><td>Real power of levels 0 to 4 in mW. Used only for the OSD and GCS text</td></tr>
+<tr><td><code>RC10_OPTION</code></td><td>94</td><td>VTX power switch on RC channel 10. Use the channel of your switch</td></tr>
+</tbody>
+</table>
+</div>
+<p>SmartAudio 2.0 sends a power level number, not a power in mW. The <code>VTX_POWER</code> values are labels for the levels:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th><code>VTX_POWER</code></th><th>SmartAudio level</th><th>Output</th><th>OSD</th></tr>
+</thead>
+<tbody>
+<tr><td>25</td><td>0</td><td>1 W</td><td><code>1W</code></td></tr>
+<tr><td>200</td><td>1</td><td>3 W</td><td><code>3W</code></td></tr>
+<tr><td>500</td><td>2</td><td>5 W</td><td><code>5W</code></td></tr>
+<tr><td>800</td><td>3</td><td>7 W</td><td><code>7W</code></td></tr>
+<tr><td>10000</td><td>4</td><td>10 W</td><td><code>10W</code></td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Power switch:</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Switch</th><th>Positions</th></tr>
+</thead>
+<tbody>
+<tr><td>3-position</td><td>1 W, 5 W, 10 W</td></tr>
+<tr><td>6-position</td><td>1 W, 3 W, 5 W, 5 W, 7 W, 10 W</td></tr>
+</tbody>
+</table>
+</div>
+<p>Each power change that the VTX accepts gives a GCS message, for example <code>VTX: SA2.0 F4 5800MHz, 5W</code>.</p>
+<p><strong>Pit mode:</strong> SmartAudio 2.0 cannot turn pit mode on (Betaflight has the same limit). The Alpha 10 stops answering SmartAudio after a pit-on command, until a VTX power cycle. For this reason the firmware never sends pit-on to a SmartAudio 2.0 VTX, and the lowest switch position is 1 W. If the VTX starts in pit mode (OSD <code>PIT</code>), clear bit 0 of <code>VTX_OPTIONS</code>: the firmware then takes the VTX out of pit mode.</p>
+<blockquote>
+<p><strong>Warning:</strong> At 7 W and 10 W the VTX gets hot in seconds without airflow. Connect the antenna before you apply power, and give the VTX airflow on the bench.</p>
+</blockquote>
 <h3 id="vrx-integration-tbs-fusion--skyzone"><a class="header" href="#vrx-integration-tbs-fusion--skyzone">VRX Integration (TBS Fusion / Skyzone)</a></h3>
 <p>Working video receiver control under ArduPilot. Supports:</p>
 <ul>
@@ -4542,10 +4616,10 @@ support for relays, sensors, and telemetry makes it ready for real-world mission
 </tbody>
 </table>
 </div>
-<p><img src="icm-42688p-hxy/package-3d.jpg" alt="Package"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/package-3d.jpg" alt="Package"><span class="img-wrapper"><img src="icm-42688p-hxy/package-3d.jpg" alt="Package"></span></label></p>
 <hr>
 <h2 id="internal-block-diagram"><a class="header" href="#internal-block-diagram">Internal Block Diagram</a></h2>
-<p><img src="icm-42688p-hxy/block-diagram.png" alt="Block Diagram"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/block-diagram.png" alt="Block Diagram"><span class="img-wrapper"><img src="icm-42688p-hxy/block-diagram.png" alt="Block Diagram"></span></label></p>
 <p>The internal architecture includes:</p>
 <ul>
 <li>MEMS gyroscope drive (CV, Demod, LPF, VCO, MUX/VGA) with quadrature compensation</li>
@@ -4579,7 +4653,7 @@ support for relays, sensors, and telemetry makes it ready for real-world mission
 <hr>
 <h2 id="pin-description"><a class="header" href="#pin-description">Pin Description</a></h2>
 <p>Package: LGA14-2.5x3x1.00mm3</p>
-<p><img src="icm-42688p-hxy/package-dimensions.jpg" alt="Package Dimensions"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/package-dimensions.jpg" alt="Package Dimensions"><span class="img-wrapper"><img src="icm-42688p-hxy/package-dimensions.jpg" alt="Package Dimensions"></span></label></p>
 <h3 id="acceleration-direction"><a class="header" href="#acceleration-direction">Acceleration Direction</a></h3>
 <p>X, Y, Z axes as marked on package (pin 1 indicator dot at corner).</p>
 <h3 id="gyroscope-direction-top-view"><a class="header" href="#gyroscope-direction-top-view">Gyroscope Direction (top view)</a></h3>
@@ -4745,7 +4819,7 @@ support for relays, sensors, and telemetry makes it ready for real-world mission
 </table>
 </div>
 <p><strong>Note:</strong> 10 MHz clock rate.</p>
-<p><img src="icm-42688p-hxy/spi-timing-params.jpg" alt="SPI Timing Parameters"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-timing-params.jpg" alt="SPI Timing Parameters"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-timing-params.jpg" alt="SPI Timing Parameters"></span></label></p>
 <hr>
 <h2 id="functional-description"><a class="header" href="#functional-description">Functional Description</a></h2>
 <h3 id="1-terminology"><a class="header" href="#1-terminology">1. Terminology</a></h3>
@@ -4884,9 +4958,9 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 </table>
 </div>
 <h4 id="321-spi-read"><a class="header" href="#321-spi-read">3.2.1 SPI Read</a></h4>
-<p><img src="icm-42688p-hxy/spi-read-timing.png" alt="SPI Read Timing"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-read-timing.png" alt="SPI Read Timing"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-read-timing.png" alt="SPI Read Timing"></span></label></p>
 <p>SPI read command completes in 16 clocks. Multi-byte reads add 8 more clock cycles per byte.</p>
-<p><img src="icm-42688p-hxy/spi-multi-read.png" alt="SPI Multi-Byte Read"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-multi-read.png" alt="SPI Multi-Byte Read"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-multi-read.png" alt="SPI Multi-Byte Read"></span></label></p>
 <ul>
 <li>Bit0: R/W control bit, set to 1</li>
 <li>Bit1-7: Address AD(6:0) is the register address</li>
@@ -4894,9 +4968,9 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 <li>Bit16-…: Data DO(…:8) (read mode), additional data (MSB first)</li>
 </ul>
 <h4 id="322-spi-write"><a class="header" href="#322-spi-write">3.2.2 SPI Write</a></h4>
-<p><img src="icm-42688p-hxy/spi-write.png" alt="SPI Write Timing"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-write.png" alt="SPI Write Timing"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-write.png" alt="SPI Write Timing"></span></label></p>
 <p>SPI single-byte write command completes in 16 clocks. Multi-byte writes add 8 more clock cycles per byte.</p>
-<p><img src="icm-42688p-hxy/spi-multi-write.png" alt="SPI Multi-Byte Write"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-multi-write.png" alt="SPI Multi-Byte Write"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-multi-write.png" alt="SPI Multi-Byte Write"></span></label></p>
 <ul>
 <li>Bit0: R/W control bit, set to 0</li>
 <li>Bit1-7: Address AD(6:0) is the register address</li>
@@ -4904,7 +4978,7 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 <li>Bit16-…: Data DI(…:8) (write mode), additional data written (MSB first)</li>
 </ul>
 <h4 id="323-spi-3-wire-mode-read"><a class="header" href="#323-spi-3-wire-mode-read">3.2.3 SPI 3-Wire Mode Read</a></h4>
-<p><img src="icm-42688p-hxy/spi-3wire-read.png" alt="SPI 3-Wire Read"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/spi-3wire-read.png" alt="SPI 3-Wire Read"><span class="img-wrapper"><img src="icm-42688p-hxy/spi-3wire-read.png" alt="SPI 3-Wire Read"></span></label></p>
 <p>3-wire mode is configured by writing 1 to the SIM bit. 4-wire write and 3-wire write use only 3 signal lines with identical logic and timing, so 4-wire write configures the slave device to 3-wire mode first, then 3-wire mode access is used.</p>
 <p>SPI read command completes in 16 clocks.</p>
 <ul>
@@ -5171,9 +5245,9 @@ Slave: – → – → SAK → – → SAK → – → – → SAK → DATA → 
 <hr>
 <hr>
 <h2 id="6d-orientation-detection"><a class="header" href="#6d-orientation-detection">6D Orientation Detection</a></h2>
-<p><img src="icm-42688p-hxy/orientation-6d.jpg" alt="6D Orientation Detection"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/orientation-6d.jpg" alt="6D Orientation Detection"><span class="img-wrapper"><img src="icm-42688p-hxy/orientation-6d.jpg" alt="6D Orientation Detection"></span></label></p>
 <h2 id="gyroscope-mounting-orientations"><a class="header" href="#gyroscope-mounting-orientations">Gyroscope Mounting Orientations</a></h2>
-<p><img src="icm-42688p-hxy/gyro-mounting-orientations.png" alt="Gyroscope Mounting Orientations"></p>
+<p><label class="checkbox-label"><input class="checkbox-img" type="checkbox"><img src="icm-42688p-hxy/gyro-mounting-orientations.png" alt="Gyroscope Mounting Orientations"><span class="img-wrapper"><img src="icm-42688p-hxy/gyro-mounting-orientations.png" alt="Gyroscope Mounting Orientations"></span></label></p>
 <hr>
 <p><em>Translated from Chinese datasheet by HuaXuanYang (HXY) Electronics. This is NOT the original InvenSense/TDK ICM-42688-P datasheet — it is a compatible/clone part from HXY with similar register interface. Original document: ICM-42688P-HXY.pdf</em></p>
 <div style="break-before: page; page-break-before: always;"></div>
@@ -5962,7 +6036,7 @@ regulations, spectrum use requirements, and program-specific safety guidelines.<
 
         <script src="elasticlunr-ef4e11c1.min.js"></script>
         <script src="mark-09e88c2c.min.js"></script>
-        <script src="searcher-c2a407aa.js"></script>
+        <script src="searcher-09f2665d.js"></script>
 
         <script src="clipboard-1626706a.min.js"></script>
         <script src="highlight-abc7f01d.js"></script>

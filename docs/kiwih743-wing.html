@@ -44,10 +44,10 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-ae7316fd.js";
+            window.path_to_searchindex_js = "searchindex-06df2318.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc-3c26ad55.js"></script>
+        <script src="toc-eb5214c2.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -209,7 +209,7 @@
 </nav>
 <h2 id="overview"><a class="header" href="#overview">Overview</a></h2>
 <p>The <strong>KiwiH743-Wing</strong> is a Pixhawk-format flight controller system consisting of two boards: a Flight Controller and a Power Distribution Board (PDB). Designed for expendable quadcopters and long-range fixed-wing drones. Ready to use with Rover, Wing, Quadcopter, and Hexacopter configurations.</p>
-<p><strong>Premium features:</strong> GPS-less takeoff, FBWB heading hold, RTL heading mode, IRC Tramp VTX control, VRX integration (TBS Fusion, Skyzone Steadyview), wind override from GCS.</p>
+<p><strong>Premium features:</strong> GPS-less takeoff, FBWB heading hold, RTL heading mode, IRC Tramp VTX control, SmartAudio 10 W VTX control, VRX integration (TBS Fusion, Skyzone Steadyview), wind override from GCS.</p>
 <hr>
 <h2 id="firmware"><a class="header" href="#firmware">Firmware</a></h2>
 <div class="table-wrapper">
@@ -808,6 +808,80 @@ relay set 5 0   # release reset
 <h3 id="irc-tramp-vtx-control"><a class="header" href="#irc-tramp-vtx-control">IRC Tramp VTX Control</a></h3>
 <p>Full IRC Tramp protocol support under ArduPilot. Change VTX power, band, channel, and pit mode directly from your GCS or OSD — no need for SmartAudio.</p>
 <p>Works with TBS Unify, Rush Tank, and other Tramp-compatible VTXs.</p>
+<h3 id="smartaudio-10-w-vtx-akk-alpha-10"><a class="header" href="#smartaudio-10-w-vtx-akk-alpha-10">SmartAudio 10 W VTX (AKK Alpha 10)</a></h3>
+<p>ArduPilot 4.6 and 4.7 control the AKK Alpha 10 (5.8 GHz, 1/3/5/7/10 W) with SmartAudio 2.0. All five power levels are available, including 10 W. The OSD and the GCS messages show the real power (<code>1W</code> to <code>10W</code>).</p>
+<p>Requires an ArduPilot 4.6 or 4.7 build later than 2026-12-08. ArduPilot 4.5 does not have this feature. Older builds do not have the parameters <code>VTX_CUST_LVL</code> and <code>VTX_CUST_TXT0</code>..<code>VTX_CUST_TXT4</code>.</p>
+<p><strong>Wiring:</strong> VTX connector. Connect the VTX SmartAudio wire to <code>R2</code> (white) and set <code>SERIAL2_OPTIONS 8</code> (swap TX/RX). If you connect it to <code>T2</code> (green), set <code>SERIAL2_OPTIONS 0</code>.</p>
+<p><strong>Parameters</strong> (Mission Planner <code>.param</code> format). Load the file, then reboot the flight controller:</p>
+<pre><code>SERIAL2_PROTOCOL,37
+SERIAL2_OPTIONS,8
+VTX_ENABLE,1
+VTX_POWER,25
+VTX_OPTIONS,104
+VTX_BAND,3
+VTX_CHANNEL,3
+VTX_FREQ,5800
+VTX_MAX_POWER,10000
+VTX_CUST_PWR,10000
+VTX_CUST_DBM,0
+VTX_CUST_LVL,4
+VTX_CUST_TXT0,1000
+VTX_CUST_TXT1,3000
+VTX_CUST_TXT2,5000
+VTX_CUST_TXT3,7000
+VTX_CUST_TXT4,10000
+RC10_OPTION,94
+OSD1_VTX_PWR_EN,1
+</code></pre>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Parameter</th><th>Value</th><th>Function</th></tr>
+</thead>
+<tbody>
+<tr><td><code>SERIAL2_PROTOCOL</code></td><td>37</td><td>SmartAudio on Serial 2 (VTX connector)</td></tr>
+<tr><td><code>VTX_POWER</code></td><td>25</td><td>Start power. 25 is level 0 (1 W)</td></tr>
+<tr><td><code>VTX_OPTIONS</code></td><td>104</td><td>Unlocked (8), 1 stop bit (32), ignore CRC (64). Do not set the pit mode bits 0, 1 and 2</td></tr>
+<tr><td><code>VTX_BAND</code>, <code>VTX_CHANNEL</code>, <code>VTX_FREQ</code></td><td>3, 3, 5800</td><td>Example: band F, channel 4, 5800 MHz. Change all three, or set only <code>VTX_FREQ</code></td></tr>
+<tr><td><code>VTX_MAX_POWER</code></td><td>10000</td><td>Lets the power switch select the 10 W level</td></tr>
+<tr><td><code>VTX_CUST_PWR</code>, <code>VTX_CUST_LVL</code></td><td>10000, 4</td><td>Adds 10 W as SmartAudio level 4</td></tr>
+<tr><td><code>VTX_CUST_TXT0</code>..<code>4</code></td><td>1000..10000</td><td>Real power of levels 0 to 4 in mW. Used only for the OSD and GCS text</td></tr>
+<tr><td><code>RC10_OPTION</code></td><td>94</td><td>VTX power switch on RC channel 10. Use the channel of your switch</td></tr>
+</tbody>
+</table>
+</div>
+<p>SmartAudio 2.0 sends a power level number, not a power in mW. The <code>VTX_POWER</code> values are labels for the levels:</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th><code>VTX_POWER</code></th><th>SmartAudio level</th><th>Output</th><th>OSD</th></tr>
+</thead>
+<tbody>
+<tr><td>25</td><td>0</td><td>1 W</td><td><code>1W</code></td></tr>
+<tr><td>200</td><td>1</td><td>3 W</td><td><code>3W</code></td></tr>
+<tr><td>500</td><td>2</td><td>5 W</td><td><code>5W</code></td></tr>
+<tr><td>800</td><td>3</td><td>7 W</td><td><code>7W</code></td></tr>
+<tr><td>10000</td><td>4</td><td>10 W</td><td><code>10W</code></td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Power switch:</strong></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Switch</th><th>Positions</th></tr>
+</thead>
+<tbody>
+<tr><td>3-position</td><td>1 W, 5 W, 10 W</td></tr>
+<tr><td>6-position</td><td>1 W, 3 W, 5 W, 5 W, 7 W, 10 W</td></tr>
+</tbody>
+</table>
+</div>
+<p>Each power change that the VTX accepts gives a GCS message, for example <code>VTX: SA2.0 F4 5800MHz, 5W</code>.</p>
+<p><strong>Pit mode:</strong> SmartAudio 2.0 cannot turn pit mode on (Betaflight has the same limit). The Alpha 10 stops answering SmartAudio after a pit-on command, until a VTX power cycle. For this reason the firmware never sends pit-on to a SmartAudio 2.0 VTX, and the lowest switch position is 1 W. If the VTX starts in pit mode (OSD <code>PIT</code>), clear bit 0 of <code>VTX_OPTIONS</code>: the firmware then takes the VTX out of pit mode.</p>
+<blockquote>
+<p><strong>Warning:</strong> At 7 W and 10 W the VTX gets hot in seconds without airflow. Connect the antenna before you apply power, and give the VTX airflow on the bench.</p>
+</blockquote>
 <h3 id="vrx-integration-tbs-fusion--skyzone"><a class="header" href="#vrx-integration-tbs-fusion--skyzone">VRX Integration (TBS Fusion / Skyzone)</a></h3>
 <p>Working video receiver control under ArduPilot. Supports:</p>
 <ul>
@@ -1239,7 +1313,7 @@ osd_layout 0 30 1 12 V     # messages
 
         <script src="elasticlunr-ef4e11c1.min.js"></script>
         <script src="mark-09e88c2c.min.js"></script>
-        <script src="searcher-c2a407aa.js"></script>
+        <script src="searcher-09f2665d.js"></script>
 
         <script src="clipboard-1626706a.min.js"></script>
         <script src="highlight-abc7f01d.js"></script>
