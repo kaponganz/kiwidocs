@@ -37,11 +37,11 @@ The **KiwiH743-Wing** is a Pixhawk-format flight controller system consisting of
 
 | Firmware | Version | Updated | Download |
 |---|---|---|---|
-| ArduPilot 4.7 | 4.7.2-dev (aaacd44a) | 2026-11-09 | [KiwiH743-wing-4.7.zip](download/KiwiH743-wing-4.7.zip) |
-| ArduPilot 4.6 | 4.6.3-dev (35170aed) | 2026-11-24 | [KiwiH743-wing.zip](download/KiwiH743-wing.zip) |
+| ArduPilot 4.7 | 4.7.3-dev (317dbbc0) | 2026-12-08 | [KiwiH743-wing-4.7.zip](download/KiwiH743-wing-4.7.zip) |
+| ArduPilot 4.6 | 4.6.3-dev (f23f6ffc) | 2026-12-08 | [KiwiH743-wing.zip](download/KiwiH743-wing.zip) |
 | ArduPilot 4.5 | 4.5.7-dev (92ab05ca) | 2026-11-03 | [KiwiH743-wing-4.5.zip](download/KiwiH743-wing-4.5.zip) |
-| ArduPilot 4.7 (no IMU CLKIN) | 4.7.2-dev (aaacd44a) | 2026-11-09 | [KiwiH743-wing-noclkin-4.7.zip](download/KiwiH743-wing-noclkin-4.7.zip) |
-| ArduPilot 4.6 (no IMU CLKIN) | 4.6.3-dev (35170aed) | 2026-11-24 | [KiwiH743-wing-noclkin.zip](download/KiwiH743-wing-noclkin.zip) |
+| ArduPilot 4.7 (no IMU CLKIN) | 4.7.3-dev (317dbbc0) | 2026-12-08 | [KiwiH743-wing-noclkin-4.7.zip](download/KiwiH743-wing-noclkin-4.7.zip) |
+| ArduPilot 4.6 (no IMU CLKIN) | 4.6.3-dev (f23f6ffc) | 2026-12-08 | [KiwiH743-wing-noclkin.zip](download/KiwiH743-wing-noclkin.zip) |
 | ArduPilot 4.5 (no IMU CLKIN) | 4.5.7-dev (92ab05ca) | 2026-11-03 | [KiwiH743-wing-noclkin-4.5.zip](download/KiwiH743-wing-noclkin-4.5.zip) |
 | INAV 9.1 | 9.1.1-dev (6944bd5c) | 2026-10-14 | [KiwiH743-wing-inav.zip](download/KiwiH743-wing-inav.zip) |
 | Betaflight | — | — | TBD |
@@ -54,7 +54,12 @@ The INAV zip contains the `.hex` (target `KIWIH743WING`) plus the target sources
 
 ### Previous versions
 
-_No previous versions archived yet._
+| Firmware | Version | Updated | Download |
+|---|---|---|---|
+| ArduPilot 4.7 | 4.7.2-dev (aaacd44a) | 2026-11-09 | [KiwiH743-wing-4.7-2026-11-09.zip](download/old/KiwiH743-wing-4.7-2026-11-09.zip) |
+| ArduPilot 4.6 | 4.6.3-dev (35170aed) | 2026-11-24 | [KiwiH743-wing-2026-11-24.zip](download/old/KiwiH743-wing-2026-11-24.zip) |
+| ArduPilot 4.7 (no IMU CLKIN) | 4.7.2-dev (aaacd44a) | 2026-11-09 | [KiwiH743-wing-noclkin-4.7-2026-11-09.zip](download/old/KiwiH743-wing-noclkin-4.7-2026-11-09.zip) |
+| ArduPilot 4.6 (no IMU CLKIN) | 4.6.3-dev (35170aed) | 2026-11-24 | [KiwiH743-wing-noclkin-2026-11-24.zip](download/old/KiwiH743-wing-noclkin-2026-11-24.zip) |
 
 ---
 
@@ -547,7 +552,7 @@ Works with TBS Unify, Rush Tank, and other Tramp-compatible VTXs.
 
 ArduPilot 4.6 and 4.7 control the AKK Alpha 10 (5.8 GHz, 1/3/5/7/10 W) with SmartAudio 2.0. All five power levels are available, including 10 W. The OSD and the GCS messages show the real power (`1W` to `10W`).
 
-Requires an ArduPilot 4.6 or 4.7 build later than 2026-12-08. ArduPilot 4.5 does not have this feature. Older builds do not have the parameters `VTX_CUST_LVL` and `VTX_CUST_TXT0`..`VTX_CUST_TXT4`.
+Requires the ArduPilot 4.6 build 4.6.3-dev (f23f6ffc) or the 4.7 build 4.7.3-dev (317dbbc0), both 2026-12-08, or later. ArduPilot 4.5 does not have this feature. Older builds do not have the parameters `VTX_CUST_LVL` and `VTX_CUST_TXT0`..`VTX_CUST_TXT4`.
 
 **Wiring:** VTX connector. Connect the VTX SmartAudio wire to `R2` (white) and set `SERIAL2_OPTIONS 8` (swap TX/RX). If you connect it to `T2` (green), set `SERIAL2_OPTIONS 0`.
 

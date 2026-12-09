@@ -44,7 +44,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-06df2318.js";
+            window.path_to_searchindex_js = "searchindex-866677d5.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-eb5214c2.js"></script>
@@ -194,7 +194,7 @@
 </thead>
 <tbody>
 <tr><td>ArduPilot 4.7 (Antenna Tracker, F405-12S)</td><td>TBD</td><td>—</td><td>build fails: MT6701 compass driver not ported to 4.7 (<a href="https://github.com/chexov/kiwi-boards/issues/27">#27</a>)</td></tr>
-<tr><td>ArduPilot 4.6 (Antenna Tracker, F405-12S)</td><td>4.6.3-dev (35170aed)</td><td>2026-11-24</td><td><a href="download/KiwiF405-12S-Tracker.zip">KiwiF405-12S-Tracker.zip</a></td></tr>
+<tr><td>ArduPilot 4.6 (Antenna Tracker, F405-12S)</td><td>4.6.3-dev (f23f6ffc)</td><td>2026-12-08</td><td><a href="download/KiwiF405-12S-Tracker.zip">KiwiF405-12S-Tracker.zip</a></td></tr>
 <tr><td>ArduPilot 4.5 (Antenna Tracker, F405-12S)</td><td>TBD</td><td>—</td><td>build fails: IMU CLKIN code not gated for F1/F4 (<a href="https://github.com/chexov/kiwi-boards/issues/40">#40</a>)</td></tr>
 <tr><td>ArduPilot 4.7 (VRX control, F103)</td><td>TBD</td><td>—</td><td>build fails: hwdef uses HAL_NO_GPIO_IRQ, removed in 4.7 (<a href="https://github.com/chexov/kiwi-boards/issues/43">#43</a>)</td></tr>
 <tr><td>ArduPilot 4.6 (VRX control, F103)</td><td>4.6.3-dev (5436f451)</td><td>2026-05-01</td><td><a href="download/KiwiF103-VRX.zip">KiwiF103-VRX.zip</a></td></tr>
@@ -206,9 +206,18 @@
 <p>Three ArduPilot branches are maintained in parallel: 4.5 (Plane-4.5.7 LTS), 4.6 (current), and 4.7. Pick the one that matches your fleet.</p>
 </blockquote>
 <p>The 4.6 VRX control build is the last one that builds: IMU CLKIN code does not compile on F103 yet (<a href="https://github.com/chexov/kiwi-boards/issues/41">#41</a>).</p>
-<p>The 2026-11-04 Antenna Tracker build has no IMU CLKIN: F4 boards use the IMU’s internal oscillator. Same ArduPilot commit as the 2026-11-03 build.</p>
+<p>The Antenna Tracker build has no IMU CLKIN: F4 boards use the IMU’s internal oscillator.</p>
 <h3 id="previous-versions"><a class="header" href="#previous-versions">Previous versions</a></h3>
-<p><em>No previous versions archived yet.</em></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Firmware</th><th>Version</th><th>Updated</th><th>Download</th></tr>
+</thead>
+<tbody>
+<tr><td>ArduPilot 4.6 (Antenna Tracker, F405-12S)</td><td>4.6.3-dev (35170aed)</td><td>2026-11-24</td><td><a href="download/old/KiwiF405-12S-Tracker-2026-11-24.zip">KiwiF405-12S-Tracker-2026-11-24.zip</a></td></tr>
+</tbody>
+</table>
+</div>
 <h2 id="призначення"><a class="header" href="#призначення">Призначення</a></h2>
 <p>Комплект наземної станції керування FPV дроном призначений для забезпечення безпеки операторів дронів.</p>
 <p>Комплект є основою для побудови інфраструктури наземної станції.</p>
