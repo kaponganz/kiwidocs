@@ -37,16 +37,18 @@ The **KiwiH743-Wing** is a Pixhawk-format flight controller system consisting of
 
 | Firmware | Version | Updated | Download |
 |---|---|---|---|
-| ArduPilot 4.7 | 4.7.3-dev (317dbbc0) | 2026-12-08 | [KiwiH743-wing-4.7.zip](download/KiwiH743-wing-4.7.zip) |
-| ArduPilot 4.6 | 4.6.3-dev (f23f6ffc) | 2026-12-08 | [KiwiH743-wing.zip](download/KiwiH743-wing.zip) |
+| ArduPilot 4.7 | 4.7.3-dev (317dbbc0, kiwi ffcbbcd) | 2026-12-18 | [KiwiH743-wing-4.7.zip](download/KiwiH743-wing-4.7.zip) |
+| ArduPilot 4.6 | 4.6.3-dev (f23f6ffc, kiwi 460a6ac) | 2026-12-18 | [KiwiH743-wing.zip](download/KiwiH743-wing.zip) |
 | ArduPilot 4.5 | 4.5.7-dev (92ab05ca) | 2026-11-03 | [KiwiH743-wing-4.5.zip](download/KiwiH743-wing-4.5.zip) |
-| ArduPilot 4.7 (no IMU CLKIN) | 4.7.3-dev (317dbbc0) | 2026-12-08 | [KiwiH743-wing-noclkin-4.7.zip](download/KiwiH743-wing-noclkin-4.7.zip) |
-| ArduPilot 4.6 (no IMU CLKIN) | 4.6.3-dev (f23f6ffc) | 2026-12-08 | [KiwiH743-wing-noclkin.zip](download/KiwiH743-wing-noclkin.zip) |
+| ArduPilot 4.7 (no IMU CLKIN) | 4.7.3-dev (317dbbc0, kiwi c2048c9) | 2026-12-18 | [KiwiH743-wing-noclkin-4.7.zip](download/KiwiH743-wing-noclkin-4.7.zip) |
+| ArduPilot 4.6 (no IMU CLKIN) | 4.6.3-dev (f23f6ffc, kiwi c2048c9) | 2026-12-18 | [KiwiH743-wing-noclkin.zip](download/KiwiH743-wing-noclkin.zip) |
 | ArduPilot 4.5 (no IMU CLKIN) | 4.5.7-dev (92ab05ca) | 2026-11-03 | [KiwiH743-wing-noclkin-4.5.zip](download/KiwiH743-wing-noclkin-4.5.zip) |
 | INAV 9.1 | 9.1.1-dev (6944bd5c) | 2026-10-14 | [KiwiH743-wing-inav.zip](download/KiwiH743-wing-inav.zip) |
 | Betaflight | — | — | TBD |
 
 > Three ArduPilot branches are maintained in parallel: 4.5 (Plane-4.5.7 LTS), 4.6 (current), and 4.7. Pick the one that matches your fleet.
+
+The 2026-12-18 builds for 4.6 and 4.7 change only the board defaults: `OSD_UNITS` defaults to 2 (SI) and is no longer read-only. The ArduPilot SHA is the same as in the 2026-12-08 builds; the `kiwi` SHA identifies the board definition. The 4.5 builds keep `OSD_UNITS 0` read-only.
 
 The `no IMU CLKIN` builds are an A/B test control with the external 32.768 kHz IMU clock disabled — IMUs run on their internal oscillators. Same `APJ_BOARD_ID`, loads with the same bootloader.
 
@@ -56,9 +58,13 @@ The INAV zip contains the `.hex` (target `KIWIH743WING`) plus the target sources
 
 | Firmware | Version | Updated | Download |
 |---|---|---|---|
+| ArduPilot 4.7 | 4.7.3-dev (317dbbc0) | 2026-12-08 | [KiwiH743-wing-4.7-2026-12-08.zip](download/old/KiwiH743-wing-4.7-2026-12-08.zip) |
 | ArduPilot 4.7 | 4.7.2-dev (aaacd44a) | 2026-11-09 | [KiwiH743-wing-4.7-2026-11-09.zip](download/old/KiwiH743-wing-4.7-2026-11-09.zip) |
+| ArduPilot 4.6 | 4.6.3-dev (f23f6ffc) | 2026-12-08 | [KiwiH743-wing-2026-12-08.zip](download/old/KiwiH743-wing-2026-12-08.zip) |
 | ArduPilot 4.6 | 4.6.3-dev (35170aed) | 2026-11-24 | [KiwiH743-wing-2026-11-24.zip](download/old/KiwiH743-wing-2026-11-24.zip) |
+| ArduPilot 4.7 (no IMU CLKIN) | 4.7.3-dev (317dbbc0) | 2026-12-08 | [KiwiH743-wing-noclkin-4.7-2026-12-08.zip](download/old/KiwiH743-wing-noclkin-4.7-2026-12-08.zip) |
 | ArduPilot 4.7 (no IMU CLKIN) | 4.7.2-dev (aaacd44a) | 2026-11-09 | [KiwiH743-wing-noclkin-4.7-2026-11-09.zip](download/old/KiwiH743-wing-noclkin-4.7-2026-11-09.zip) |
+| ArduPilot 4.6 (no IMU CLKIN) | 4.6.3-dev (f23f6ffc) | 2026-12-08 | [KiwiH743-wing-noclkin-2026-12-08.zip](download/old/KiwiH743-wing-noclkin-2026-12-08.zip) |
 | ArduPilot 4.6 (no IMU CLKIN) | 4.6.3-dev (35170aed) | 2026-11-24 | [KiwiH743-wing-noclkin-2026-11-24.zip](download/old/KiwiH743-wing-noclkin-2026-11-24.zip) |
 
 ---
